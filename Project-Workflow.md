@@ -8,6 +8,6 @@ Information about the copies of the dataset:
 Workflow:
 
 * Variable engineering with small changes what we saw after the data visualization:
- - sdsdsf
+* * sdsdsf
 * One hot encoding for categorical variables
 
