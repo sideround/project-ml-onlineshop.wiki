@@ -24,7 +24,7 @@
 ### Hypertuning:
 
 * **Equilibrate Revenue** (stratify data, do downsampling)
-* Create more variables: **clustering **with kNN to have 3 types of sessions as new variables
+* Create more variables: **clustering** with kNN to have 3 types of sessions as new variables
 * Try with and without outliers
 * Try with different NaNs
 * We will need to **minimize false-positive** metrics in the confusion matrix
