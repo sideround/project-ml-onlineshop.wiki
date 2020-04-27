@@ -14,10 +14,10 @@
   * change revenue to 0 and 1 (label encoding) (and other variables that have boolean)
   * others encode with one hot encoding
 * **Create copy and new csv of the dataframe**: encoded and also export to CSV so that every person could work on it's copy
-* **correlation ** check (heatmap)
-* **pairplot ** of numerical variables (after one hot encoding all should be numerical)
+* **correlation** check (heatmap)
+* **pairplot** of numerical variables (after one hot encoding all should be numerical)
   * zoom in pairplot, plot only the variables that are interesting for us
-* **Split ** to train and test
+* **Split** to train and test
 * **Scale**
 * **First model to try**: Logistic Regression, try with data that we have (with outliers and missing data filled with ffill).
 
