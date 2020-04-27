@@ -17,8 +17,9 @@
 * **correlation** check (heatmap)
 * **pairplot** of numerical variables (after one hot encoding all should be numerical)
   * zoom in pairplot, plot only the variables that are interesting for us
+* **Split** to X data and y target (X, y = iris.data, iris.target)
 * **Split** to train and test
-* **Scale**
+* **Scale** (in the first code along split was done after scaling, but Paula said to split to train and test before)
 * **First model to try**: Logistic Regression, try with data that we have (with outliers and missing data filled with ffill).
 
 ### Hypertuning:
