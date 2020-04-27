@@ -3,11 +3,28 @@ Information about the copies of the dataset:
 * original = raw (no changes)
 * data = copy of the original
 * clean = clean data, no errors, correct data types (objects and floats), **with NaNs**
+* clean_no_nan = clean data, NaNs filled with ffill
 
 
 Workflow:
+* **Data transformation/engineering** with small changes what we saw after the data visualization:
+  * operating system: 5-8 values don't give much information, there is no relation to Revenue True. Change 5,6,7,8 to 'other'.
+  * browser: values 3, 7, 9, 11, 12, 13 change to 'other'
+* **One hot encoding** for the categorical variables
+  * change revenue to 0 and 1 (label encoding) (and other variables that have boolean)
+  * others encode with one hot encoding
+* **Create copy and new csv of the dataframe**: encoded and also export to CSV so that every person could work on it's copy
+* **correlation **check (heatmap)
+* **pairplot **of numerical variables (after one hot encoding all should be numerical)
+  * zoom in pairplot, plot only the variables that are interesting for us
+* **Split **to train and test
+* **Scale**
+* **First model to try**: Logistic Regression, try with data that we have (with outliers and missing data filled with ffill).
 
-* Variable engineering with small changes what we saw after the data visualization:
-  * sdsdsf
-* One hot encoding for categorical variables
+Hypertuning:
 
+* Equilibrate Revenue (stratify data, do downsampling)
+* Create more variables: clustering with kNN to have 3 types of sessions as new variables
+* Try with and without outliers
+* Try with different NaNs
+* We will need to minimize false-positive metrics in the confusion matrix
