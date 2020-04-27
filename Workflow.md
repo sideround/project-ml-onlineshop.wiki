@@ -7,6 +7,7 @@ Information about the copies of the dataset:
 
 Workflow:
 
-* Variable engineering
+* Variable engineering with small changes what we saw after the data visualization:
+ - sdsdsf
 * One hot encoding for categorical variables
 
