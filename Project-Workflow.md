@@ -10,6 +10,7 @@
 * **Data transformation/engineering** with small changes what we saw after the data visualization:
   * operating system: 5-8 values don't give much information, there is no relation to Revenue True. Change 5,6,7,8 to 'other'. Jota 28
   * browser: values 3, 7, 9, 11, 12, 13 change to 'other'
+  * TrafficType
 * **One hot encoding** for the categorical variables Kristina 29
   * change revenue to 0 and 1 (label encoding) (and other variables that have boolean)
   * others encode with one hot encoding
