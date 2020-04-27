@@ -19,6 +19,8 @@
   * zoom in pairplot, plot only the variables that are interesting for us
 * **Split** to X data and y target (X, y = iris.data, iris.target)
 * **Split** to train and test
+  * from sklearn.model_selection import train_test_split
+  * X_train, X_test, y_train, y_test = train_test_split(X, y, test_size = 0.3)
 * **Scale** (in the first code along split was done after scaling, but Paula said to split to train and test before)
   * as an example, scaled to gaussian: X_scaled = preprocessing.scale(X)
 * **First model to try**: Logistic Regression, try with data that we have (with outliers and missing data filled with ffill).
