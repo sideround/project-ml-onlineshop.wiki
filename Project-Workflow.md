@@ -27,4 +27,5 @@
 * Create more variables: **clustering** with kNN to have 3 types of sessions as new variables
 * Try with and without outliers
 * Try with different NaNs
+* Try different models with different parameters. **Each person to try 3 models**
 * We will need to **minimize false-positive** metrics in the confusion matrix
