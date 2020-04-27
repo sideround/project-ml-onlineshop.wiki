@@ -8,22 +8,24 @@
 
 ### Workflow:
 * **Data transformation/engineering** with small changes what we saw after the data visualization:
-  * operating system: 5-8 values don't give much information, there is no relation to Revenue True. Change 5,6,7,8 to 'other'.
+  * operating system: 5-8 values don't give much information, there is no relation to Revenue True. Change 5,6,7,8 to 'other'. Jota 28
   * browser: values 3, 7, 9, 11, 12, 13 change to 'other'
-* **One hot encoding** for the categorical variables
+* **One hot encoding** for the categorical variables Kristina 29
   * change revenue to 0 and 1 (label encoding) (and other variables that have boolean)
   * others encode with one hot encoding
 * **Create copy and new csv of the dataframe**: encoded and also export to CSV so that every person could work on it's copy
-* **correlation** check (heatmap)
+* **correlation** check (heatmap) Isaac y equilibration
 * **pairplot** of numerical variables (after one hot encoding all should be numerical)
   * zoom in pairplot, plot only the variables that are interesting for us
-* **Split** to X data and y target (X, y = iris.data, iris.target)
+* **Split** to X data and y target (X, y = iris.data, iris.target) Sosa
 * **Split** to train and test
   * from sklearn.model_selection import train_test_split
   * X_train, X_test, y_train, y_test = train_test_split(X, y, test_size = 0.3)
 * **Scale** (in the first code along split was done after scaling, but Paula said to split to train and test before)
   * as an example, scaled to gaussian: X_scaled = preprocessing.scale(X)
-* **First model to try**: Logistic Regression, try with data that we have (with outliers and missing data filled with ffill).
+* **First model to try**: Logistic Regression, try with data that we have (with outliers and missing data filled with ffill). Pau
+
+todo para martes/miercoles
 
 ### Hypertuning:
 
