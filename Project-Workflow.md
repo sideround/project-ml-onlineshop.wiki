@@ -20,6 +20,7 @@
 * **Split** to X data and y target (X, y = iris.data, iris.target)
 * **Split** to train and test
 * **Scale** (in the first code along split was done after scaling, but Paula said to split to train and test before)
+  * as an example, scaled to gaussian: X_scaled = preprocessing.scale(X)
 * **First model to try**: Logistic Regression, try with data that we have (with outliers and missing data filled with ffill).
 
 ### Hypertuning:
