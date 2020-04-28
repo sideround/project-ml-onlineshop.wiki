@@ -29,7 +29,7 @@
 
 todo para martes/miercoles
 
-### Hypertuning:
+### Hypertuning and other changes:
 
 * **Equilibrate Revenue** (stratify data, do downsampling)
 * Create more variables: **clustering** with kNN to have 3 types of sessions as new variables
