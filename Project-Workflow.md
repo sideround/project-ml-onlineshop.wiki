@@ -4,6 +4,7 @@
 * data = copy of the original
 * clean = clean data, no errors, correct data types (objects and floats), **with NaNs**
 * clean_no_nan = clean data, NaNs filled with ffill
+* df_encoded = all categorical variables transformed to numeric
 
 
 ### Workflow:
