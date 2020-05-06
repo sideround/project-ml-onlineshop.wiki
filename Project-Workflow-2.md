@@ -15,6 +15,8 @@
 * Split data (train_test_split)
 * Run each model
 * Short description about each model
+  * In RandomForest do the feature selection
+  * Run models with only selected features (**probably will do it in the pipeline**)
 * Visualize model results
 * Heperparameter tuning for each model
 * Run each model with best parameters
