@@ -1,7 +1,23 @@
-# Data cleaning, visualization, correlation, transformation
+# 1. Data cleaning, visualization, correlation, transformation
 * Clean errors of the columns with a function
 * Create random column (to be used in the feature selection)
 * Column transformation
 ### download clean csv without filling csv
-* Fill missing values 
+* Fill missing values (ffill)
+### download clean_no_nan to csv
+
+# 2. ML Modeling
+* Encoding data
+### download encoded data to csv
+* define X and y
+* Balance data (undersample NearMiss)
+* Scale data (StandardScaler)
+* Split data (train_test_split)
+* Run each model
+* Visualize model results
+* Heperparameter tuning for each model
+* Run each model with best parameters
+* Visualize model results
+
+
 
