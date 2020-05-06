@@ -11,8 +11,8 @@
 ### download encoded data to csv
 * define X and y
 * Balance data (undersample NearMiss)
-* Scale data (StandardScaler)
 * Split data (train_test_split)
+* Scale data (StandardScaler)
 * Run each model
 * Short description about each model
   * In RandomForest do the feature selection
