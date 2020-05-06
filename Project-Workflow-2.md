@@ -29,3 +29,12 @@
 * Other changes (different percentage of train and test..)
 * Cross-validation with and without kfold
 * Run one deep learning model
+
+
+***
+
+1st part - Sosa (with Isaak if have the function finished)
+2nd part - Kristina with Sosa (Sosa taking care of visualizations)
+3rd part - Pau and Jota
+Readme - Isaak
+Presentation ?
