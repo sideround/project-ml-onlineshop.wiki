@@ -14,10 +14,16 @@
 * Scale data (StandardScaler)
 * Split data (train_test_split)
 * Run each model
+* Short description about each model
 * Visualize model results
 * Heperparameter tuning for each model
 * Run each model with best parameters
 * Visualize model results
 
-
-
+# 3. ML Modeling (pipeline and deep learning)
+* Create pipeline and try all models models 
+* Try with different scalers
+* Try with oversampling (SMOTE)
+* Other changes (different percentage of train and test..)
+* Cross-validation with and without kfold
+* Run one deep learning model
