@@ -33,8 +33,8 @@
 
 ***
 
-1st part - Sosa (with Isaak if have the function finished)
-2nd part - Kristina with Sosa (Sosa taking care of visualizations)
-3rd part - Pau and Jota
-Readme - Isaak
-Presentation ?
+* 1st part - Sosa (with Isaak if have the function finished)
+* 2nd part - Kristina with Sosa (Sosa taking care of visualizations)
+* 3rd part - Pau and Jota
+* Readme - Isaak
+* Presentation ?
