@@ -18,7 +18,7 @@
   * In RandomForest do the feature selection
   * Run models with only selected features (**probably will do it in the pipeline**)
 * Visualize model results
-* Heperparameter tuning for each model
+* Hyperparameter tuning for each model
 * Run each model with best parameters
 * Visualize model results
 
